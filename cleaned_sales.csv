@@ -1,0 +1,6 @@
+order_id,date,product,category,quantity,unit_price,line_total
+ORD-101,2026-12-01,Wireless Headphones,Electronics,2,129.99,259.98
+ORD-102,2026-12-02,Usb Hub,Electronics,3,49.50,148.50
+ORD-103,2026-12-03,Standing Desk,Furniture,1,599.00,599.00
+ORD-104,2026-12-04,Desk Lamp,Accessories,4,75.00,300.00
+ORD-105,2026-12-05,Monitor Stand,Furniture,1,106.00,106.00
