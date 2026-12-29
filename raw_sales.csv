@@ -1,0 +1,9 @@
+order_id,date,product,category,quantity,unit_price
+ ord-101 ,12/01/2026, wireless headphones ,electronics,2,"$129.99"
+ORD-102,2026/12/02,USB hub,Electronics,3,$49.50
+ORD-103,"Dec 03, 2026",standing desk, furniture ,1,"$599.00"
+ORD-104,2026-12-04,desk lamp,Accessories,4,75.00
+ORD-105,12/05/2026,Monitor Stand,Furniture,1,106.00
+ORD-101,12/06/2026,wireless headphones,electronics,2,129.99
+ORD-106,bad-date,Mouse,Accessories,1,20.00
+ORD-107,2026-12-07,Keyboard,Electronics,-1,45.00
